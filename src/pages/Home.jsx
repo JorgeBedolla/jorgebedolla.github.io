@@ -1,10 +1,8 @@
 import { Link } from '../router/RouterContext.jsx';
 import PortfolioSlider from '../components/PortfolioSlider.jsx';
 
-function Home() {
-  return (
-    <section className="page-section">
-      <PortfolioSlider />
+
+/* <PortfolioSlider />
 
       <div className="hero-intro">
         <h1>Bienvenido a mi Portafolio</h1>
@@ -21,6 +19,12 @@ function Home() {
           </Link>
         </div>
       </div>
+      */
+function Home() {
+  return (
+    <section className="page-section">
+      
+      <img src="/whois.jpg" alt="Banner principal" />
     </section>
   );
 }
