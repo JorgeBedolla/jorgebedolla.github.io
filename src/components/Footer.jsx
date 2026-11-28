@@ -1,7 +1,7 @@
 function Footer() {
   return (
     <footer className="footer">
-      <p>© {new Date().getFullYear()} Portafolio. Construido con React.</p>
+      <p>© {new Date().getFullYear()} Jorge Bedolla</p>
     </footer>
   );
 }

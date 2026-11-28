@@ -1,0 +1,95 @@
+======================================================================
+INSTRUCTIVO PARA COLOCAR ICONOS E IMÁGENES EN EL PORTAFOLIO
+======================================================================
+
+Las carpetas necesarias ya fueron creadas dentro de `public/`:
+
+  public/
+  ├── icons/
+  │   ├── favicon.svg         (opcional, icono vectorial de la pestaña)
+  │   ├── favicon.png         (icono de la pestaña del navegador)
+  │   └── header-icon.png     (icono al lado del nombre "Jorge Bedolla")
+  └── images/
+      └── slider/
+          ├── slide-1.jpg     (imagen de fondo de la diapositiva 1)
+          ├── slide-2.jpg     (imagen de fondo de la diapositiva 2)
+          └── slide-3.jpg     (imagen de fondo de la diapositiva 3)
+
+Nota: En Vite, todo lo que guardes dentro de `public/` se sirve desde
+la raíz `/` (por ejemplo, `public/icons/favicon.png` se carga como
+`/icons/favicon.png`).
+
+
+----------------------------------------------------------------------
+1. ICONO DE LA PESTAÑA DEL NAVEGADOR (FAVICON)
+----------------------------------------------------------------------
+Archivo esperado:
+  - `public/icons/favicon.png`  (recomendado: 32x32 px o 64x64 px)
+  - O `public/icons/favicon.svg` (formato vectorial)
+
+Dónde está configurado:
+  - `index.html` (etiquetas `<link rel="icon" ...>`).
+
+Pasos:
+  1. Copia tu icono en `public/icons/` con el nombre `favicon.png`
+     (o `favicon.svg`).
+  2. Recarga el navegador (si no cambia de inmediato, usa Ctrl + Shift + R
+     para limpiar la caché del favicon).
+
+
+----------------------------------------------------------------------
+2. ICONO EN EL HEADER (JUNTO A "JORGE BEDOLLA")
+----------------------------------------------------------------------
+Archivo esperado:
+  - `public/icons/header-icon.png`
+    (recomendado: cuadrado, 64x64 px o 128x128 px, fondo transparente).
+
+Dónde está configurado:
+  - `src/components/Header.jsx` en la constante `BRAND_ICON_PATH`.
+  - Se muestra automáticamente a 32x32 px junto a "Jorge Bedolla".
+  - Mientras el archivo no exista, el icono se oculta sin mostrar error
+    visual.
+
+Si prefieres usar otro formato (por ejemplo `.svg` o `.webp`):
+  1. Guarda tu archivo en `public/icons/` (ej. `public/icons/logo.svg`).
+  2. Abre `src/components/Header.jsx` y cambia:
+     `const BRAND_ICON_PATH = '/icons/logo.svg';`
+
+
+----------------------------------------------------------------------
+3. IMÁGENES DE FONDO Y TEXTO DEL SLIDER AUTOMÁTICO
+----------------------------------------------------------------------
+Archivos esperados:
+  - `public/images/slider/slide-1.jpg`
+  - `public/images/slider/slide-2.jpg`
+  - `public/images/slider/slide-3.jpg`
+  (Recomendado: formato horizontal 16:9, por ejemplo 1600x900 px o
+  1920x1080 px, en `.jpg` o `.webp` optimizado para web).
+
+Dónde se configura el texto encima de cada imagen y las rutas:
+  - `src/data/sliderData.js`
+
+Cada diapositiva en `portfolioSlides` tiene esta estructura:
+  {
+    id: 'slide-1',
+    image: '/images/slider/slide-1.jpg',  // Ruta en public/
+    badge: 'Portafolio',                  // Etiqueta superior (opcional)
+    title: 'Diseño y Desarrollo Web',     // Título principal encima
+    description: 'Texto descriptivo...',  // Subtítulo encima
+    ctaText: 'Ver proyectos',             // Texto del botón (opcional)
+    ctaTo: '/proyectos',                  // Ruta del botón (opcional)
+  }
+
+Para agregar más diapositivas o cambiar imágenes/textos:
+  1. Coloca las nuevas imágenes dentro de `public/images/slider/`.
+  2. Edita o agrega objetos en el arreglo `portfolioSlides` dentro de
+     `src/data/sliderData.js`.
+  3. Puedes cambiar la velocidad del cambio automático editando
+     `SLIDER_INTERVAL_MS` en `src/data/sliderData.js` (valor por defecto:
+     `5000` ms = 5 segundos).
+
+Nota sobre ubicación del slider:
+  - El componente `PortfolioSlider` (`src/components/PortfolioSlider.jsx`)
+    está integrado actualmente en `src/pages/Home.jsx` (la vista principal
+    del Portafolio). Si también deseas mostrarlo en `src/pages/Projects.jsx`,
+    solo importa `<PortfolioSlider />` en ese archivo.
