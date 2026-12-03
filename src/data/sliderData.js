@@ -11,7 +11,7 @@ export const SLIDER_INTERVAL_MS = 5000;
 export const portfolioSlides = [
   {
     id: 'slide-1',
-    image: '/images/slider/slide-1.jpg',
+    image: '/images/slider/webDevelop.jpg',
     badge: 'Portafolio',
     title: 'Diseño y Desarrollo Web',
     description:
@@ -21,7 +21,7 @@ export const portfolioSlides = [
   },
   {
     id: 'slide-2',
-    image: '/images/slider/slide-2.jpg',
+    image: '/images/slider/multiplatform.png',
     badge: 'Experiencia Responsiva',
     title: 'Soluciones Multiplataforma',
     description:
@@ -31,7 +31,7 @@ export const portfolioSlides = [
   },
   {
     id: 'slide-3',
-    image: '/images/slider/slide-3.jpg',
+    image: '/images/slider/ReactLogo.jpg',
     badge: 'Desarrollo Frontend',
     title: 'Proyectos con React y Vite',
     description:
