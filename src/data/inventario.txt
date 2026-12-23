@@ -1,0 +1,15 @@
+marca|modelo|usuarioAsignado|numeroSerie|garantia
+Dell|Latitude 5440|Carlos Mendoza|DL-5440-001|2027-01-18
+Dell|Latitude 5440|Sofía Ramírez|DL-5440-002|2028-04-12
+Dell|OptiPlex 7010||DL-7010-003|2027-02-05
+HP|EliteBook 840 G10|Alejandro Torres|HP-840-004|2028-06-20
+HP|EliteBook 840 G10||HP-840-005|2026-12-30
+HP|ProDesk 400 G9|Mariana López|HP-400-006|2026-11-14
+Lenovo|ThinkPad T14 Gen 4|Diego Herrera|LN-T14-007|2027-03-08
+Lenovo|ThinkPad T14 Gen 4|Valeria Cruz|LN-T14-008|2028-09-15
+Lenovo|ThinkPad L15||LN-L15-009|2026-10-22
+Apple|MacBook Pro 14 M3|Jorge Bedolla|AP-MBP-010|2029-01-10
+Apple|MacBook Air M2||AP-MBA-011|2027-01-28
+Apple|MacBook Air M2|Fernanda Morales|AP-MBA-012|2028-02-19
+Asus|ExpertBook B9|Luis Navarro|AS-EB9-013|2027-11-03
+Asus|ExpertBook B9||AS-EB9-014|2027-03-14

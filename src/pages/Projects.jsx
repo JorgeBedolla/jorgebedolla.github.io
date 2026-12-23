@@ -1,8 +1,11 @@
+import ProjectList from '../components/ProjectList.jsx';
+
 function Projects() {
   return (
     <section className="page-section">
       <h1>Proyectos</h1>
-      <p>Aquí podrás listar los proyectos destacados de tu portafolio.</p>
+      <p>Aquí podrás explorar los proyectos realizados en mi portafolio.</p>
+      <ProjectList />
     </section>
   );
 }
